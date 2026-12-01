@@ -209,6 +209,7 @@
       const metaRows = [];
       metaRows.push(`<div><strong>Address:</strong> <a href="https://www.facebook.com/profile.php?id=61578617232611">HMI Lab - E805 C7 - HUST</a></div>`);
       if (p.email) metaRows.push(`<div><strong>Email:</strong> <a href="mailto:${p.email}">${p.email}</a></div>`);
+      if (p.personal_email) metaRows.push(`<div>(Personal email) <a href="mailto:${p.personal_email}">${p.personal_email}</a></div>`);
       if (p.orcid) metaRows.push(`<div><strong>ORCID:</strong> <a href="https://orcid.org/${p.orcid}" target="_blank" rel="me noopener noreferrer">${p.orcid}</a></div>`);
       if (metaRows.length) {
         document.getElementById("meta").innerHTML = metaRows.join("");
