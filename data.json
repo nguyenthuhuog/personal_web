@@ -44,6 +44,18 @@
       "year": "2025",
       "doi": "10.1007/978-3-031-96126-7_4",
       "status": "Published"
+    },
+    {
+      "authors": "D.-V. Nguyen, D. T. T. Ha, N. T. Huong, and N. D. Hoa",
+      "title": "Self-Supervised Transfer Learning for Label-Efficient Multigas Electronic Nose Calibration",
+      "venue": "IEEE Sensors Journal",
+      "type": "journal",
+      "volume": "",
+      "number": "",
+      "pages": "",
+      "year": "2026",
+      "doi": "10.1109/JSEN.2026.3744191",
+      "status": "Early Access"
     }
   ],
   "projects": [
@@ -129,6 +141,6 @@
     "Languages & Databases": "Python, C/C++, MATLAB, SQL, HTML/CSS, UV",
     "Libraries & Frameworks": "PyTorch, TensorFlow, Scikit-learn, Pandas, NumPy, Matplotlib",
     "Research Tools & Platforms": "Git, Google Colab, Kaggle, Anaconda, LaTeX",
-    "Languages": "English (IELTS 8.0)"
+    "Languages": "English (IELTS 7.5 Overall (L: 8.5, R: 8.5, W: 6.5, S: 6.0 -- Dec 2026))"
   }
 }
