@@ -92,13 +92,14 @@
   "experience": [
     {
       "role": "Teaching Assistant",
-          "organization": "School of Electrical and Electronic Engineering - Hanoi University of Science and Technology",
-          "orgUrl": "https://hust.edu.vn/",
-          "period": "Jan 2026 – Present",
+      "organization": "School of Electrical and Electronic Engineering - Hanoi University of Science and Technology",
+      "orgUrl": "https://hust.edu.vn/",
+      "period": "Jan 2026 – Present",
       "highlights": [
-              "Assisted with in-class exercises, conducted tutorial/problem-solving sessions, and evaluated student coursework.",
-              "Co-supervised undergraduate projects and provided technical consultations to resolve student inquiries."
-            ] 
+        "Courses assisted: Databases, Data Structures and Algorithms, Technology Thinking and Engineering Design, and Undergraduate Projects.",
+        "Assisted with in-class exercises, conducted tutorial/problem-solving sessions, and evaluated student coursework.",
+        "Co-supervised undergraduate projects and provided technical consultations to resolve student inquiries."
+      ]
     },
     {
       "role": "AI Engineer",
